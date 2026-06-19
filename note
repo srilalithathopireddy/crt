@@ -1,0 +1,7 @@
+## space complexity:
+what is it?
+just like time complexity measures how long an algorithm takes based on input size N ,Space complexity 
+measures how much extra memory an algorithm requries as N grows.
+##Recursion
+Recursion is a problem solving technique where a funtion solves a problem by calling itself on a similar 
+version  of thr same problem until a stopping condition(base case) is reached.

@@ -1,0 +1,40 @@
+Array Rotations:
+what is Array Rotations:
+more elements lrft or right by K positions.
+Example:
+Input:[1,2,3,4,5]
+left rotate by 2
+Output:[3,4,45,1,2]
+Example:Imagine 5 students studying in a row:
+A B C D E 
+if teacher says,
+first 2 students go to the end of the line.
+step 1:B C D E A 
+step 2:C D E A B 
+left rotation by 2.
+now if teacher says:
+last two students come to the front:
+Line:A B C D E 
+step 1:E A B C D 
+step 2:D E A B C 
+that's right rotation by 2.
+Logic: Store first 'k' elements temperarily,shift remaining left,then append stored elements.
+Method 2:
+Optimal method(reverse algorithm)
+algorithm:
+1) reverse first k elements
+2) reverse remaining  elements
+3) reverse entire array 
+original:
+A B C D E -rotate left by 2
+1) B A C D E 
+2) B A E D C 
+3) C D E A B
+Time & Space Complexity:
+Method              Time            Space
+Extra array         0(n)            0(n)
+Revarsal            0(n)            0(1)
+RIGHT Rotation:
+Right rotate by k:
+Right rotate by k=left rotate by(n-k)
+#Function to reverse part of array:
